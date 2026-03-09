@@ -1,0 +1,15 @@
+<div class="detail">
+
+  <img [src]="show.image?.original" alt="{{ show.name }}">
+
+  <div>
+    <h1>{{ show.name }}</h1>
+
+    <p><strong>Idioma:</strong> {{ show.language }}</p>
+    <p><strong>Estado:</strong> {{ show.status }}</p>
+    <p><strong>Canal:</strong> {{ show.network?.name }}</p>
+
+    <div [innerHTML]="show.summary"></div>
+  </div>
+
+</div>
